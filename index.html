@@ -4,33 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ao Chang | RNA & Medical Imaging</title>
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="mountains.svg">
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" href="rna.svg">
 </head>
 <body id="top">
 <header><nav>
-<a class="brand" href="#top"><svg viewBox="0 0 38 32" width="36" aria-hidden="true"><path fill="#56ada3" d="M11 28 26 5 38 28Z"/><path fill="#075958" d="M0 28 15 2 30 28H22L15 15 8 28Z"/></svg>Ao Chang</a>
+<a class="brand" aria-label="Ao Chang" href="#top">AC</a>
 <a href="#about" data-cn="个人简介">About Me</a><a href="#news" data-cn="动态">News</a><a href="#publications" data-cn="论文">Publications</a>
 <button id="language">中文</button>
 </nav></header>
-<div class="layout">
-<aside>
-<img src="mountains.svg" alt="" width="180" height="180">
-<div><h1>Ao Chang</h1>
-<p data-cn="中国科学技术大学">University of Science and Technology of China</p>
-<a class="scholar" href="https://scholar.google.com/citations?user=Pac69T0AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><svg width="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 8 12 2l12 6-12 6-9-4.5V18H1V9zm5 5 7 3.5 7-3.5v5q-7 6-14 0Z"/></svg>Google Scholar ↗</a><div class="scholar"><a target="_blank" rel="noopener" href="https://dblp.org/pid/316/2882.html">DBLP ↗</a><a target="_blank" rel="noopener" href="https://github.com/chuyhu">GitHub ↗</a></div>
-<div class="scholar"><a target="_blank" rel="noopener" href="https://orcid.org/0009-0000-9706-1077">ORCID ↗</a><a href="mailto:aochang@mail.ustc.edu.cn" title="aochang@mail.ustc.edu.cn" data-cn="邮箱 ✉">Email ✉</a></div></div>
-</aside>
 <main>
 <section id="about">
-<h2 data-cn="个人简介">About Me</h2>
-<p data-cn="我是 Ao Chang，研究方向是 RNA 计算生物学与医学影像分析。我关注如何利用结构信息，让模型更好地理解 RNA 序列和三维医学影像。">I’m <strong>Ao Chang</strong>. My research spans <b>RNA computational biology</b> and <b>medical image analysis</b>. I study how structural information can help models interpret RNA sequences and 3D medical images.</p>
-<p data-cn="在 RNA 研究中，我关注结构引导的基础模型、非经典碱基配对和 RNA 与小分子的相互作用。在医学影像方面，我研究高效三维分割、交互式提示和超声图像分析。">In RNA, I work on structure-guided foundation models, non-canonical base pairing and RNA–compound interactions. In medical imaging, I focus on efficient 3D segmentation, interactive prompting and ultrasound analysis.</p>
+<div class="bio">
+<h1>Ao Chang</h1>
+<p class="affiliation" data-cn="中国科学技术大学">University of Science and Technology of China</p>
+<p data-cn="我研究 RNA 计算生物学和医学影像分析。在 RNA 研究中，我关注结构引导的基础模型，以及长链非编码 RNA 中相距较远的碱基如何配对。">I work on computational RNA biology and medical image analysis. My research on RNA focuses on structure-guided foundation models and long-range base pairing in long non-coding RNA.</p>
+<p data-cn="在医学影像方面，我研究高效三维分割与交互式分割，探索如何利用少量标注勾画器官和病灶的边界。">In medical imaging, I develop efficient and interactive methods for segmenting organs and lesions in 3D scans.</p>
+<div class="contacts">
+<a href="mailto:aochang@mail.ustc.edu.cn" title="aochang@mail.ustc.edu.cn" data-cn="邮箱">Email</a>
+<a href="https://scholar.google.com/citations?user=Pac69T0AAAAJ&amp;hl=zh-CN">Google Scholar</a>
+<a href="https://dblp.org/pid/316/2882.html">DBLP</a>
+<a href="https://orcid.org/0009-0000-9706-1077">ORCID</a>
+<a href="https://github.com/chuyhu">GitHub</a>
+</div>
+</div>
+<img src="rna.svg" width="400" height="390" alt="Schematic of the cloverleaf secondary structure of tRNA">
 </section>
 <section id="news"><h2 data-cn="近期动态">News</h2>
 <div id="updates"></div></section>
 <section id="publications"><h2 id="publication-heading">Selected publications</h2>
-<p class="author-key" data-cn="（<code>#</code> 共同贡献，<code>*</code> 通讯作者）">(<code>#</code>: equal contribution, <code>*</code>: corresponding author)</p>
+<p class="author-key" data-cn="（<code>#</code> 共同贡献，<code>*</code> 通讯作者）"><code>#</code> Equal contribution &nbsp; · &nbsp; <code>*</code> Corresponding author</p>
 <div id="filters">
 <button data-cn="代表作">Selected</button><button data-cn="全部">All</button><button>RNA</button><button data-cn="医学影像">Medical Imaging</button>
 </div>
@@ -39,7 +42,6 @@
 </section>
 <footer>© Ao Chang <a href="#top" data-cn="返回顶部 ↑">Back to top ↑</a></footer>
 </main>
-</div>
 <script src="papers.js"></script>
 <script src="site.js"></script>
 </body>
